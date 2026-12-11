@@ -1,6 +1,6 @@
 ---
 title: "Utgivningsfest för Brand: Fritidens rum"
-date: 2026-13-16 18:00:00
+date: 2026-12-16 18:00:00
 forms: [Fest]
 locations: [Stockholm]
 topics: []
